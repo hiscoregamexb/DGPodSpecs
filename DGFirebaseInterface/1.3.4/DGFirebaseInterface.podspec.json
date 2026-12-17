@@ -1,0 +1,21 @@
+{
+  "authors": "Diguo",
+  "homepage": "https://github.com/hiscoregamexb/DGPodSpecs",
+  "license": {
+    "file": "LICENSE",
+    "type": "MIT"
+  },
+  "name": "DGFirebaseInterface",
+  "platforms": {
+    "ios": "15.0"
+  },
+  "public_header_files": "DGFirebase/Classes/Interface/**/*.h",
+  "source": {
+    "http": "http://diguo.synology.me:34567/repository/cocoapods/diguo/ios/frameworks/DGFirebaseInterface-1.3.4.zip",
+    "sha256": "58f8a26937149aacb85b610afac4a6c9c5baed884008c615c1493754a29aaa2a"
+  },
+  "source_files": "DGFirebase/Classes/Interface/**/*.h",
+  "static_framework": true,
+  "summary": "DGFirebaseInterface SDK for iOS.",
+  "version": "1.3.4"
+}

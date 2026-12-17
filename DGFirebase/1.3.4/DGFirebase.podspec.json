@@ -1,0 +1,38 @@
+{
+  "authors": "Diguo",
+  "default_subspecs": [
+    "Core"
+  ],
+  "homepage": "https://github.com/hiscoregamexb/DGPodSpecs",
+  "license": {
+    "type": "MIT"
+  },
+  "name": "DGFirebase",
+  "platforms": {
+    "ios": "15.0"
+  },
+  "source": {
+    "http": "http://diguo.synology.me:34567/repository/cocoapods/diguo/ios/frameworks/DGFirebase-1.3.4.zip",
+    "sha256": "e303b4cf53f884ebfdf9806bfa17b3e5b0c7ab8b5e21420438bf4a340d26d3c7"
+  },
+  "subspecs": [
+    {
+      "dependencies": {
+        "DGFirebaseCore": [
+          "1.3.3"
+        ]
+      },
+      "name": "Core"
+    },
+    {
+      "dependencies": {
+        "DGFirebaseRemoteConfig": [
+          "1.3.2"
+        ]
+      },
+      "name": "RemoteConfig"
+    }
+  ],
+  "summary": "DGFirebase SDK for iOS.",
+  "version": "1.3.4"
+}

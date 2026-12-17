@@ -1,0 +1,31 @@
+{
+  "authors": "Diguo",
+  "dependencies": {
+    "DGBase": [
+      "~> 0.1.27"
+    ]
+  },
+  "homepage": "https://github.com/hiscoregamexb/DGPodSpecs",
+  "ios": {
+    "vendored_frameworks": "ios/DGAdBase.xcframework"
+  },
+  "license": {
+    "file": "LICENSE",
+    "type": "MIT"
+  },
+  "name": "DGAdBase",
+  "platforms": {
+    "ios": "13.0"
+  },
+  "pod_target_xcconfig": {
+    "BUILD_LIBRARY_FOR_DISTRIBUTION": "YES"
+  },
+  "source": {
+    "http": "http://diguo.synology.me:34567/repository/cocoapods/diguo/ios/frameworks/DGAdBase-0.1.13.zip",
+    "sha256": "6b58740257727c39b7919dd554c1eb7a6ab1cdf76661836a537deda30cc9f5d8"
+  },
+  "static_framework": true,
+  "summary": "DGAdBase SDK for iOS.",
+  "swift_versions": "5.0",
+  "version": "0.1.13"
+}

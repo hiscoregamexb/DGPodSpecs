@@ -1,0 +1,42 @@
+{
+  "authors": "Diguo",
+  "dependencies": {
+    "AmazonPublisherServicesSDK": [
+      "~> 4.10"
+    ],
+    "AppLovinSDK": [
+      "~> 13.1"
+    ],
+    "DGAdAdapter": [
+      "~> 1.1.0"
+    ],
+    "DGAdBase": [
+      "~> 0.1.6"
+    ],
+    "Google-Mobile-Ads-SDK": [
+      "~> 12.3"
+    ],
+    "UnityAds": [
+      "~> 4.13"
+    ]
+  },
+  "homepage": "https://github.com/hiscoregamexb/DGPodSpecs",
+  "ios": {
+    "vendored_frameworks": "ios/DGAdOwlGopher.xcframework"
+  },
+  "license": {
+    "file": "LICENSE",
+    "type": "MIT"
+  },
+  "name": "DGAdOwlGopher",
+  "platforms": {
+    "ios": "13.0"
+  },
+  "source": {
+    "http": "http://diguo.synology.me:34567/repository/cocoapods/diguo/ios/frameworks/DGAdOwlGopher-1.2.0.zip",
+    "sha256": "0fc302ec08ea3ad065a278a59e096dd6947aa1a8e182f1b101842a9bd62b8fdd"
+  },
+  "static_framework": true,
+  "summary": "DGAdOwlGopher SDK for iOS.",
+  "version": "1.2.0"
+}

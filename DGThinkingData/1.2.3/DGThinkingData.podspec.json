@@ -1,0 +1,38 @@
+{
+  "authors": "Diguo",
+  "default_subspecs": [
+    "Core"
+  ],
+  "homepage": "https://github.com/hiscoregamexb/DGPodSpecs",
+  "license": {
+    "type": "MIT"
+  },
+  "name": "DGThinkingData",
+  "platforms": {
+    "ios": "13.0"
+  },
+  "source": {
+    "http": "http://diguo.synology.me:34567/repository/cocoapods/diguo/ios/frameworks/DGThinkingData-1.2.3.zip",
+    "sha256": "3f920d741277fa4098b215b8fe4f22ba08bb8a3b7652709cb341c76026b6ddb7"
+  },
+  "subspecs": [
+    {
+      "dependencies": {
+        "DGThinkingDataCore": [
+          "1.2.3"
+        ]
+      },
+      "name": "Core"
+    },
+    {
+      "dependencies": {
+        "DGThinkingDataForward": [
+          "1.2.3"
+        ]
+      },
+      "name": "Forward"
+    }
+  ],
+  "summary": "DGThinkingData SDK for iOS.",
+  "version": "1.2.3"
+}

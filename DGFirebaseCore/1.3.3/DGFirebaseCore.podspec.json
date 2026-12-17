@@ -1,0 +1,33 @@
+{
+  "authors": "Diguo",
+  "dependencies": {
+    "DGFirebaseInterface": [
+      "~> 1.3"
+    ],
+    "Firebase/Analytics": [
+      "= 12.6.0"
+    ],
+    "Firebase/Crashlytics": [
+      "= 12.6.0"
+    ]
+  },
+  "homepage": "https://github.com/hiscoregamexb/DGPodSpecs",
+  "ios": {
+    "vendored_frameworks": "ios/DGFirebaseCore.xcframework"
+  },
+  "license": {
+    "file": "LICENSE",
+    "type": "MIT"
+  },
+  "name": "DGFirebaseCore",
+  "platforms": {
+    "ios": "15.0"
+  },
+  "source": {
+    "http": "http://diguo.synology.me:34567/repository/cocoapods/diguo/ios/frameworks/DGFirebaseCore-1.3.3.zip",
+    "sha256": "363c496db9239c3f574ff425d4e5bc278bf783785208afa942a7dfa6db9ef5d8"
+  },
+  "static_framework": true,
+  "summary": "DGFirebaseCore SDK for iOS.",
+  "version": "1.3.3"
+}

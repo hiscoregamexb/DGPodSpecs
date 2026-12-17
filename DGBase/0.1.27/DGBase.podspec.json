@@ -1,0 +1,26 @@
+{
+  "authors": "Diguo",
+  "homepage": "https://github.com/hiscoregamexb/DGPodSpecs",
+  "ios": {
+    "vendored_frameworks": "ios/DGBase.xcframework"
+  },
+  "license": {
+    "file": "LICENSE",
+    "type": "MIT"
+  },
+  "name": "DGBase",
+  "platforms": {
+    "ios": "13.0"
+  },
+  "pod_target_xcconfig": {
+    "BUILD_LIBRARY_FOR_DISTRIBUTION": "YES"
+  },
+  "source": {
+    "http": "http://diguo.synology.me:34567/repository/cocoapods/diguo/ios/frameworks/DGBase-0.1.27.zip",
+    "sha256": "612eaa61e6eabcbb22a61788e1e6cee06201f26cbce11343ea64b139e977e3a7"
+  },
+  "static_framework": true,
+  "summary": "DGBase SDK for iOS.",
+  "swift_versions": "5.0",
+  "version": "0.1.27"
+}

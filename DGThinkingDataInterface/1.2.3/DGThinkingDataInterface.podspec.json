@@ -1,0 +1,21 @@
+{
+  "authors": "Diguo",
+  "homepage": "https://github.com/hiscoregamexb/DGPodSpecs",
+  "license": {
+    "file": "LICENSE",
+    "type": "MIT"
+  },
+  "name": "DGThinkingDataInterface",
+  "platforms": {
+    "ios": "13.0"
+  },
+  "public_header_files": "DGThinkingData/Classes/Interface/**/*.h",
+  "source": {
+    "http": "http://diguo.synology.me:34567/repository/cocoapods/diguo/ios/frameworks/DGThinkingDataInterface-1.2.3.zip",
+    "sha256": "dc0a1905a6651639ea987beb4dcdb31cb1a10e6e0d1d3d0a605016e71f433800"
+  },
+  "source_files": "DGThinkingData/Classes/Interface/**/*.{h,m}",
+  "static_framework": true,
+  "summary": "DGThinkingDataInterface SDK for iOS.",
+  "version": "1.2.3"
+}

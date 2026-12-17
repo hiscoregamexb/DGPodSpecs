@@ -1,0 +1,22 @@
+{
+  "authors": "Diguo",
+  "homepage": "https://github.com/hiscoregamexb/DGPodSpecs",
+  "ios": {
+    "vendored_frameworks": "ios/DGThinkingDataForward.xcframework"
+  },
+  "license": {
+    "file": "LICENSE",
+    "type": "MIT"
+  },
+  "name": "DGThinkingDataForward",
+  "platforms": {
+    "ios": "13.0"
+  },
+  "source": {
+    "http": "http://diguo.synology.me:34567/repository/cocoapods/diguo/ios/frameworks/DGThinkingDataForward-1.2.3.zip",
+    "sha256": "eda462850eb4a25ff39431ddb7c19d49a688cfdc8bf06880e37faefd0aa2f42e"
+  },
+  "static_framework": true,
+  "summary": "DGThinkingDataForward SDK for iOS.",
+  "version": "1.2.3"
+}

@@ -1,0 +1,66 @@
+{
+  "authors": "Diguo",
+  "dependencies": {
+    "DGBase": [
+      "~> 0.1.25"
+    ],
+    "DGRateControl": [
+      "~> 0.1.0"
+    ]
+  },
+  "frameworks": [
+    "AdSupport",
+    "WebKit",
+    "StoreKit",
+    "CoreTelephony",
+    "SystemConfiguration"
+  ],
+  "homepage": "https://github.com/hiscoregamexb/DGPodSpecs",
+  "ios": {
+    "vendored_frameworks": "ios/DiguoGameShowSdk.xcframework"
+  },
+  "libraries": [
+    "z",
+    "sqlite3",
+    "c++"
+  ],
+  "license": {
+    "type": "MIT"
+  },
+  "name": "DiguoGameShowSdk",
+  "platforms": {
+    "ios": "13.4"
+  },
+  "pod_target_xcconfig": {
+    "CLANG_CXX_LANGUAGE_STANDARD": "c++17",
+    "EXCLUDED_ARCHS[sdk=iphonesimulator*]": "$(inherited) arm64"
+  },
+  "preserve_paths": [
+    "native/include/Diguo/**/*.{h,hpp}",
+    "native/include/Platform/iOS/**/*.{h,hpp}",
+    "native/include/Thirdparty/**/*.{h,hpp}",
+    "dcb-iOSProj/DiguoGameShowSdk/ios/Thirdparty/curl/include/ios/**/*.h"
+  ],
+  "resources": "dcb-iOSProj/DiguoGameShowSdk/ios/UI/FGAppShower.bundle",
+  "source": {
+    "http": "http://diguo.synology.me:34567/repository/cocoapods/diguo/ios/frameworks/DiguoGameShowSdk-3.0.19-rc.2.zip",
+    "sha256": "c69dce064d86630cb02b4b38f5515a391664bf4018f84f05d3abffc4eb07e6a5"
+  },
+  "static_framework": true,
+  "summary": "DiguoGameShowSdk SDK for iOS.",
+  "swift_versions": "5.0",
+  "user_target_xcconfig": {
+    "CLANG_CXX_LANGUAGE_STANDARD": "c++17",
+    "EXCLUDED_ARCHS[sdk=iphonesimulator*]": "$(inherited) arm64",
+    "HEADER_SEARCH_PATHS": "$(inherited) $(PODS_ROOT)/DiguoGameShowSdk/native/include $(PODS_ROOT)/DiguoGameShowSdk/native/include/Thirdparty $(PODS_ROOT)/DiguoGameShowSdk/native/include/** $(PODS_ROOT)/DiguoGameShowSdk/native/include/Platform/iOS $(PODS_ROOT)/DiguoGameShowSdk/native/include/Platform/iOS/** $(PODS_ROOT)/DiguoGameShowSdk/dcb-iOSProj/DiguoGameShowSdk/ios/Thirdparty/curl/include/ios"
+  },
+  "vendored_libraries": [
+    "dcb-iOSProj/DiguoGameShowSdk/ios/Thirdparty/curl/prebuilt/ios/libcrypto.a",
+    "dcb-iOSProj/DiguoGameShowSdk/ios/Thirdparty/curl/prebuilt/ios/libssl.a",
+    "dcb-iOSProj/DiguoGameShowSdk/ios/Thirdparty/curl/prebuilt/ios/libcurl.a"
+  ],
+  "version": "3.0.19-rc.2",
+  "weak_frameworks": [
+    "AppTrackingTransparency"
+  ]
+}

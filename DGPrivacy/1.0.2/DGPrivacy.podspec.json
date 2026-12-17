@@ -1,0 +1,44 @@
+{
+  "authors": "Diguo",
+  "dependencies": {
+    "DGBase": [
+      ">= 0"
+    ],
+    "GoogleUserMessagingPlatform": [
+      ">= 2.5.0"
+    ]
+  },
+  "frameworks": [
+    "UIKit",
+    "ADSupport"
+  ],
+  "homepage": "https://github.com/hiscoregamexb/DGPodSpecs",
+  "ios": {
+    "vendored_frameworks": "ios/DGPrivacy.xcframework"
+  },
+  "license": {
+    "file": "LICENSE",
+    "type": "MIT"
+  },
+  "name": "DGPrivacy",
+  "platforms": {
+    "ios": "13.0"
+  },
+  "requires_arc": "DGPrivacy/Classes/*.m",
+  "resource_bundles": {
+    "DGPrivacyResources": [
+      "DGPrivacy/Assets/**/*.xib"
+    ]
+  },
+  "resources": [
+    "DGPrivacy/Assets/DGPrivacy_Internal.bundle",
+    "DGPrivacy/Assets/GSpreadBundle.bundle"
+  ],
+  "source": {
+    "http": "http://diguo.synology.me:34567/repository/cocoapods/diguo/ios/frameworks/DGPrivacy-1.0.2.zip",
+    "sha256": "d9dbbd2613db832cf1d798754a83cd56ed155e71fbbcad308cd92a7026a5c13f"
+  },
+  "static_framework": true,
+  "summary": "DGPrivacy SDK for iOS.",
+  "version": "1.0.2"
+}
