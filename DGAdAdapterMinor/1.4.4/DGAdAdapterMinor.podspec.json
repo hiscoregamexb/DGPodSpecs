@@ -1,0 +1,64 @@
+{
+  "authors": "Diguo",
+  "dependencies": {
+    "AmazonPublisherServicesSDK": [
+      "= 4.10.2"
+    ],
+    "AppLovinMediationAmazonAdMarketplaceAdapter": [
+      "= 4.10.2.0"
+    ],
+    "AppLovinMediationBidMachineAdapter": [
+      "= 3.2.1.0.0"
+    ],
+    "AppLovinMediationFacebookAdapter": [
+      "= 6.22.0.3"
+    ],
+    "AppLovinMediationFyberAdapter": [
+      "= 8.4.5.0"
+    ],
+    "AppLovinMediationMintegralAdapter": [
+      "= 7.7.5.0.0"
+    ],
+    "AppLovinMediationPubMaticAdapter": [
+      "= 4.5.0.0"
+    ],
+    "AppLovinMediationUnityAdsAdapter": [
+      "= 4.16.0.0"
+    ],
+    "AppLovinPubMaticAdapter": [
+      "= 2.0.0"
+    ],
+    "DGAdAdapter": [
+      "~> 1.1.0"
+    ],
+    "DGAdBase": [
+      "~> 0.1.6"
+    ],
+    "OpenWrapSDK": [
+      "= 4.5.0"
+    ]
+  },
+  "homepage": "https://github.com/hiscoregamexb/DGPodSpecs",
+  "ios": {
+    "vendored_frameworks": "ios/DGAdAdapterMinor.xcframework"
+  },
+  "license": {
+    "file": "LICENSE",
+    "type": "MIT"
+  },
+  "name": "DGAdAdapterMinor",
+  "platforms": {
+    "ios": "15.0"
+  },
+  "pod_target_xcconfig": {
+    "BUILD_LIBRARY_FOR_DISTRIBUTION": "YES"
+  },
+  "source": {
+    "http": "http://diguo.synology.me:34567/repository/cocoapods/diguo/ios/frameworks/DGAdAdapterMinor-1.4.4.zip",
+    "sha256": "72803dbc907c0695904bf1f95aecd47b5d9592b076dec2ac12300dba73313792"
+  },
+  "static_framework": true,
+  "summary": "DGAdAdapterMinor SDK for iOS.",
+  "swift_versions": "5.0",
+  "version": "1.4.4"
+}

@@ -1,0 +1,83 @@
+{
+  "authors": "Diguo",
+  "dependencies": {
+    "AdSurgeADN": [
+      "= 1.9.1"
+    ],
+    "AdSurgeADNAdapterForMAX": [
+      "= 1.9.1.0"
+    ],
+    "AppLovinMediationBigoAdsAdapter": [
+      "= 4.7.0.2"
+    ],
+    "AppLovinMediationByteDanceAdapter": [
+      "= 7.2.0.5.0"
+    ],
+    "AppLovinMediationChartboostAdapter": [
+      "= 9.8.0.0"
+    ],
+    "AppLovinMediationIronSourceAdapter": [
+      "= 8.10.0.0.0"
+    ],
+    "AppLovinMediationLineAdapter": [
+      "= 2.9.20250825.1"
+    ],
+    "AppLovinMediationMolocoAdapter": [
+      "= 4.9.1.0"
+    ],
+    "AppLovinMediationSmaatoAdapter": [
+      "= 22.9.2.0"
+    ],
+    "AppLovinMediationVerveAdapter": [
+      "= 3.7.1.0"
+    ],
+    "AppLovinMediationVungleAdapter": [
+      "= 7.5.1.4"
+    ],
+    "AppLovinMediationYandexAdapter": [
+      "= 7.15.1.0"
+    ],
+    "DGAdAdapter": [
+      "~> 1.1.0"
+    ],
+    "DGAdBase": [
+      "~> 0.1.13"
+    ],
+    "TaurusxAdsSDK": [
+      "= 1.13.0"
+    ],
+    "TaurusxAdsSDK/AppLovinAdapter": [
+      "= 1.13.0"
+    ],
+    "zMaticoo": [
+      "= 1.5.4.3"
+    ],
+    "zMaticooMAXAdapter": [
+      "= 1.1.6"
+    ]
+  },
+  "frameworks": "AdSupport",
+  "homepage": "https://github.com/hiscoregamexb/DGPodSpecs",
+  "ios": {
+    "vendored_frameworks": "ios/DGAdAdapterMicro.xcframework"
+  },
+  "license": {
+    "file": "LICENSE",
+    "type": "MIT"
+  },
+  "name": "DGAdAdapterMicro",
+  "platforms": {
+    "ios": "13.0"
+  },
+  "pod_target_xcconfig": {
+    "BUILD_LIBRARY_FOR_DISTRIBUTION": "YES"
+  },
+  "source": {
+    "http": "http://diguo.synology.me:34567/repository/cocoapods/diguo/ios/frameworks/DGAdAdapterMicro-1.4.3.zip",
+    "sha256": "5fd9be75971f179608f403f53da697ea7c2207cb9bc19b2f092b096e1880c33b"
+  },
+  "static_framework": true,
+  "summary": "DGAdAdapterMicro SDK for iOS.",
+  "swift_versions": "5.0",
+  "version": "1.4.3"
+}
