@@ -1,0 +1,44 @@
+{
+  "authors": "Diguo",
+  "default_subspecs": [
+    "AdSupport",
+    "Plugins"
+  ],
+  "homepage": "https://github.com/hiscoregamexb/DGPodSpecs",
+  "license": {
+    "type": "MIT"
+  },
+  "name": "DGPlatformSupport",
+  "platforms": {
+    "ios": "13.0"
+  },
+  "source": {
+    "http": "http://diguo.synology.me:34567/repository/cocoapods/diguo/ios/frameworks/DGPlatformSupport-3.0.7.zip",
+    "sha256": "226fc6e3def487b602965cb272a7177718c9e211563bc077668497836792407e"
+  },
+  "subspecs": [
+    {
+      "name": "AdSupport",
+      "preserve_paths": "AdSupport/**/*.{h,m,mm}"
+    },
+    {
+      "name": "Plugins",
+      "preserve_paths": "Plugins/**/*.{h,m,mm}"
+    },
+    {
+      "name": "IAP",
+      "preserve_paths": "IAP/**/*.{h,m,mm}",
+      "resources": "IAP/GGIAPService/GGIAPService.bundle"
+    },
+    {
+      "name": "DD",
+      "preserve_paths": "DD/**/*.{h,m,mm,c,cpp,hpp}"
+    },
+    {
+      "name": "DD_Objc",
+      "preserve_paths": "DD_Objc/**/*.{h,m,mm}"
+    }
+  ],
+  "summary": "DGPlatformSupport SDK for iOS.",
+  "version": "3.0.7"
+}

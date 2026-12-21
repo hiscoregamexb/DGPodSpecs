@@ -1,0 +1,18 @@
+{
+  "authors": "Diguo",
+  "homepage": "https://github.com/hiscoregamexb/DGPodSpecs",
+  "license": {
+    "type": "MIT"
+  },
+  "name": "DGPlatformEngineSupport",
+  "platforms": {
+    "ios": "13.0"
+  },
+  "preserve_paths": "UnityPlugins/**/*.{h,m,mm}",
+  "source": {
+    "http": "http://diguo.synology.me:34567/repository/cocoapods/diguo/ios/frameworks/DGPlatformEngineSupport-3.0.7.zip",
+    "sha256": "71a9f8790086b93239760219f14246cb64ae6f524942124686f5bc6f2bf287a9"
+  },
+  "summary": "DGPlatformEngineSupport SDK for iOS.",
+  "version": "3.0.7"
+}
