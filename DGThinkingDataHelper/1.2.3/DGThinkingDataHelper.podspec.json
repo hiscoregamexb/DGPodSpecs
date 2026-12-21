@@ -1,0 +1,46 @@
+{
+  "authors": "Diguo",
+  "dependencies": {
+    "DGAdBase": [
+      "~> 0.1"
+    ],
+    "DGBase": [
+      "~> 0.1"
+    ],
+    "DGPrivacy": [
+      "~> 1.0"
+    ],
+    "DGRateControl": [
+      "~> 0.1"
+    ],
+    "DGThinkingDataCore": [
+      "~> 1.2"
+    ],
+    "DGThinkingDataInterface": [
+      "~> 1.2"
+    ],
+    "DiguoGameShowSdk": [
+      ">= 2.0.0.2"
+    ]
+  },
+  "homepage": "https://github.com/hiscoregamexb/DGPodSpecs",
+  "ios": {
+    "vendored_frameworks": "ios/DGThinkingDataHelper.xcframework"
+  },
+  "libraries": "c++",
+  "license": {
+    "file": "LICENSE",
+    "type": "MIT"
+  },
+  "name": "DGThinkingDataHelper",
+  "platforms": {
+    "ios": "13.0"
+  },
+  "source": {
+    "http": "http://diguo.synology.me:34567/repository/cocoapods/diguo/ios/frameworks/DGThinkingDataHelper-1.2.3.zip",
+    "sha256": "1fe3e36441679136be175c8b244a3842a40b7b0665f47e83c107c7ef3b205411"
+  },
+  "static_framework": true,
+  "summary": "DGThinkingDataHelper SDK for iOS.",
+  "version": "1.2.3"
+}

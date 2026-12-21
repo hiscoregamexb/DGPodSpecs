@@ -1,0 +1,26 @@
+{
+  "authors": "Diguo",
+  "homepage": "https://github.com/hiscoregamexb/DGPodSpecs",
+  "ios": {
+    "vendored_frameworks": "ios/DGNetwork.xcframework"
+  },
+  "license": {
+    "file": "LICENSE",
+    "type": "MIT"
+  },
+  "name": "DGNetwork",
+  "platforms": {
+    "ios": "13.0"
+  },
+  "pod_target_xcconfig": {
+    "BUILD_LIBRARY_FOR_DISTRIBUTION": "YES"
+  },
+  "source": {
+    "http": "http://diguo.synology.me:34567/repository/cocoapods/diguo/ios/frameworks/DGNetwork-0.1.1.zip",
+    "sha256": "71091dbf3e75a75b6a382472fab8812f3d0a041d7bcd58a93b0fbcdac5aed380"
+  },
+  "static_framework": true,
+  "summary": "DGNetwork SDK for iOS.",
+  "swift_versions": "5.0",
+  "version": "0.1.1"
+}

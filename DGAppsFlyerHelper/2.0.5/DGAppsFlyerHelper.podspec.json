@@ -1,0 +1,37 @@
+{
+  "authors": "Diguo",
+  "dependencies": {
+    "AppsFlyerFramework": [
+      "= 6.18.1"
+    ],
+    "DGAdBase": [
+      "~> 0.1.0"
+    ],
+    "DGAppsFlyerCore": [
+      "~> 2.0"
+    ]
+  },
+  "homepage": "https://github.com/hiscoregamexb/DGPodSpecs",
+  "ios": {
+    "vendored_frameworks": "ios/DGAppsFlyerHelper.xcframework"
+  },
+  "license": {
+    "file": "LICENSE",
+    "type": "MIT"
+  },
+  "name": "DGAppsFlyerHelper",
+  "platforms": {
+    "ios": "15.0"
+  },
+  "pod_target_xcconfig": {
+    "BUILD_LIBRARY_FOR_DISTRIBUTION": "YES"
+  },
+  "source": {
+    "http": "http://diguo.synology.me:34567/repository/cocoapods/diguo/ios/frameworks/DGAppsFlyerHelper-2.0.5.zip",
+    "sha256": "a0fa40c0eb19cba0c068deda40c744790029a4a441ebe726e86da570ba1dc766"
+  },
+  "static_framework": true,
+  "summary": "DGAppsFlyerHelper SDK for iOS.",
+  "swift_versions": "5.0",
+  "version": "2.0.5"
+}

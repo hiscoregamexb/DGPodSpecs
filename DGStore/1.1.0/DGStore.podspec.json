@@ -1,0 +1,27 @@
+{
+  "authors": "Diguo",
+  "frameworks": "StoreKit",
+  "homepage": "https://github.com/hiscoregamexb/DGPodSpecs",
+  "ios": {
+    "vendored_frameworks": "ios/DGStore.xcframework"
+  },
+  "license": {
+    "file": "LICENSE",
+    "type": "MIT"
+  },
+  "name": "DGStore",
+  "platforms": {
+    "ios": "13.4"
+  },
+  "pod_target_xcconfig": {
+    "BUILD_LIBRARY_FOR_DISTRIBUTION": "YES"
+  },
+  "source": {
+    "http": "http://diguo.synology.me:34567/repository/cocoapods/diguo/ios/frameworks/DGStore-1.1.0.zip",
+    "sha256": "25a6d13b2f9aef5745cfcbb26cb8f8be7f5d9120d200970242a75f8b08c48370"
+  },
+  "static_framework": true,
+  "summary": "DGStore SDK for iOS.",
+  "swift_versions": "5.0",
+  "version": "1.1.0"
+}
