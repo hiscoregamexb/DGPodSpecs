@@ -1,0 +1,43 @@
+{
+  "authors": "Diguo",
+  "dependencies": {
+    "DGAdBase": [
+      "~> 0.1.7"
+    ],
+    "DGAppsFlyerCore": [
+      "~> 2.0"
+    ],
+    "DGFirebaseCore": [
+      "~> 1.3"
+    ],
+    "DGGlobalTrack": [
+      "~> 1.2.1"
+    ],
+    "FBSDKCoreKit": [
+      "~> 17.0.1"
+    ]
+  },
+  "homepage": "https://github.com/hiscoregamexb/DGPodSpecs",
+  "ios": {
+    "vendored_frameworks": "ios/DGGlobalTrackHelper.xcframework"
+  },
+  "license": {
+    "file": "LICENSE",
+    "type": "MIT"
+  },
+  "name": "DGGlobalTrackHelper",
+  "platforms": {
+    "ios": "15.0"
+  },
+  "pod_target_xcconfig": {
+    "BUILD_LIBRARY_FOR_DISTRIBUTION": "YES"
+  },
+  "source": {
+    "http": "http://diguo.synology.me:34567/repository/cocoapods/diguo/ios/frameworks/DGGlobalTrackHelper-1.2.1.zip",
+    "sha256": "5c70cb393db2a513fc994bf96e282319e0fba15992dc9e0da6b2aa376032dd15"
+  },
+  "static_framework": true,
+  "summary": "DGGlobalTrackHelper SDK for iOS.",
+  "swift_versions": "5.0",
+  "version": "1.2.1"
+}

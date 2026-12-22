@@ -1,0 +1,35 @@
+{
+  "authors": "Diguo",
+  "dependencies": {
+    "Swinject": [
+      "= 2.9.1"
+    ]
+  },
+  "homepage": "https://github.com/hiscoregamexb/DGPodSpecs",
+  "ios": {
+    "vendored_frameworks": "ios/toolkit.xcframework"
+  },
+  "license": {
+    "type": "MIT"
+  },
+  "name": "toolkit",
+  "platforms": {
+    "ios": "13.0"
+  },
+  "pod_target_xcconfig": {
+    "BUILD_LIBRARY_FOR_DISTRIBUTION": "YES"
+  },
+  "resource_bundles": {
+    "toolkitResources": [
+      "toolkit/data/CoreData/Shang.xcdatamodeld"
+    ]
+  },
+  "source": {
+    "http": "http://diguo.synology.me:34567/repository/cocoapods/diguo/ios/frameworks/toolkit-4.4.3.zip",
+    "sha256": "82fd50f84371a419b6aa346e4753cbd1a163626c2a259691c049711213dc4923"
+  },
+  "static_framework": true,
+  "summary": "toolkit SDK for iOS.",
+  "swift_versions": "5.0",
+  "version": "4.4.3"
+}
