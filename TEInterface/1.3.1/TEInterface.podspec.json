@@ -1,0 +1,21 @@
+{
+  "authors": "Diguo",
+  "homepage": "https://github.com/hiscoregamexb/DGPodSpecs",
+  "license": {
+    "type": "MIT"
+  },
+  "name": "TEInterface",
+  "platforms": {
+    "ios": "13.4"
+  },
+  "prefix_header_file": false,
+  "public_header_files": "platforms/ios/TE/Interface/**/*.{h}",
+  "source": {
+    "http": "http://diguo.synology.me:34567/repository/cocoapods/diguo/ios/frameworks/TEInterface-1.3.1.zip",
+    "sha256": "6daf6d094193073e4c7a8d0a09a0030585d4eec9190407ecdd9625eaa72a4e2a"
+  },
+  "source_files": "platforms/ios/TE/Interface/**/*.{h}",
+  "static_framework": true,
+  "summary": "TEInterface SDK for iOS.",
+  "version": "1.3.1"
+}

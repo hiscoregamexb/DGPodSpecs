@@ -1,0 +1,41 @@
+{
+  "authors": "Diguo",
+  "dependencies": {
+    "TEInterface": [
+      "~> 1.3.1"
+    ]
+  },
+  "frameworks": [
+    "Foundation",
+    "SystemConfiguration",
+    "CFNetwork"
+  ],
+  "homepage": "https://github.com/hiscoregamexb/DGPodSpecs",
+  "ios": {
+    "vendored_frameworks": "ios/TECore.xcframework"
+  },
+  "libraries": [
+    "c++",
+    "z"
+  ],
+  "license": {
+    "type": "MIT"
+  },
+  "name": "TECore",
+  "platforms": {
+    "ios": "13.4"
+  },
+  "preserve_paths": [
+    "native/include/**/*.{h,hpp}",
+    "native/external/sources/**/*.h",
+    "native/external/sources/simdutf/simdutf.cpp",
+    "native/src/**/*.{h,hpp}"
+  ],
+  "source": {
+    "http": "http://diguo.synology.me:34567/repository/cocoapods/diguo/ios/frameworks/TECore-1.3.1.zip",
+    "sha256": "1594e46022221c05c7b929b195b4ea54ab6d64d833a36a889edd5c4c095244d4"
+  },
+  "static_framework": true,
+  "summary": "TECore SDK for iOS.",
+  "version": "1.3.1"
+}

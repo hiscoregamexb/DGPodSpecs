@@ -1,0 +1,27 @@
+{
+  "authors": "Diguo",
+  "dependencies": {
+    "TEInterface": [
+      "~> 1.3.1"
+    ]
+  },
+  "homepage": "https://github.com/hiscoregamexb/DGPodSpecs",
+  "ios": {
+    "vendored_frameworks": "ios/TEEngine.xcframework"
+  },
+  "libraries": "c++",
+  "license": {
+    "type": "MIT"
+  },
+  "name": "TEEngine",
+  "platforms": {
+    "ios": "13.4"
+  },
+  "source": {
+    "http": "http://diguo.synology.me:34567/repository/cocoapods/diguo/ios/frameworks/TEEngine-1.3.1.zip",
+    "sha256": "5334678f08c59bcea8a0ac6a1e3a8df989e740a37209b5a9cd19d49e1d7a7811"
+  },
+  "static_framework": true,
+  "summary": "TEEngine SDK for iOS.",
+  "version": "1.3.1"
+}

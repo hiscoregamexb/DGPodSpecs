@@ -1,0 +1,32 @@
+{
+  "authors": "Diguo",
+  "frameworks": [
+    "Foundation",
+    "MetricKit",
+    "UIKit",
+    "CryptoKit"
+  ],
+  "homepage": "https://github.com/hiscoregamexb/DGPodSpecs",
+  "ios": {
+    "vendored_frameworks": "ios/DGPerformance.xcframework"
+  },
+  "license": {
+    "text": "Copyright Diguotech. All rights reserved.",
+    "type": "Proprietary"
+  },
+  "name": "DGPerformance",
+  "platforms": {
+    "ios": "15.0"
+  },
+  "pod_target_xcconfig": {
+    "DEFINES_MODULE": "YES"
+  },
+  "source": {
+    "http": "http://diguo.synology.me:34567/repository/cocoapods/diguo/ios/frameworks/DGPerformance-1.0.2.zip",
+    "sha256": "b79b14284a2251433b459f266f764677ba40facdee7497bfd9a3f171f71e899a"
+  },
+  "static_framework": true,
+  "summary": "DGPerformance SDK for iOS.",
+  "swift_versions": "5.9",
+  "version": "1.0.2"
+}
